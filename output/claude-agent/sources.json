@@ -1,0 +1,92 @@
+[
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "title": "OpenAI Agents SDK - 公式ドキュメント（概要）",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-python/agents/",
+    "title": "Agents - OpenAI Agents SDK（エージェント定義詳細）",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+    "title": "The next evolution of the Agents SDK | OpenAI",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://techcrunch.com/2026/04/15/openai-updates-its-agents-sdk-to-help-enterprises-build-safer-more-capable-agents/",
+    "title": "OpenAI updates its Agents SDK to help enterprises build safer, more capable agents | TechCrunch",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://github.com/openai/openai-agents-python",
+    "title": "OpenAI Agents SDK - GitHub リポジトリ",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+    "title": "Agent SDK overview - Claude Code Docs",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://platform.claude.com/docs/en/agent-sdk/overview",
+    "title": "Agent SDK overview - Claude API Docs（リダイレクト元）",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python",
+    "title": "GitHub - anthropics/claude-agent-sdk-python",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk",
+    "title": "anthropic-ai/claude-agent-sdk - npm",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://platform.claude.com/docs/en/managed-agents/overview",
+    "title": "Claude Managed Agents overview - Claude API Docs",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://github.com/github/copilot-sdk",
+    "title": "GitHub - github/copilot-sdk: Multi-platform SDK for integrating GitHub Copilot Agent",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://github.blog/changelog/2026-04-02-copilot-sdk-in-public-preview/",
+    "title": "Copilot SDK in public preview - GitHub Changelog",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://docs.github.com/en/copilot",
+    "title": "GitHub Copilot documentation - GitHub Docs",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://learn.microsoft.com/en-us/agent-framework/agents/providers/github-copilot",
+    "title": "GitHub Copilot Agents | Microsoft Learn",
+    "fetched_at": "2026-05-09 00:00:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://github.com/github/copilot-sdk/blob/main/docs/integrations/microsoft-agent-framework.md",
+    "title": "copilot-sdk / Microsoft Agent Framework Integration Docs",
+    "fetched_at": "2026-05-09 00:00:00"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "title": "OpenAI Agents SDK - Overview",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-python/quickstart/",
+    "title": "OpenAI Agents SDK - Quickstart",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview",
+    "title": "Claude Code - Overview (Anthropic Docs)",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://code.claude.com/docs/llms.txt",
+    "title": "Claude Code Documentation Index",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://code.claude.com/docs/en/agent-sdk/overview.md",
+    "title": "Claude Agent SDK - Overview",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://code.claude.com/docs/en/agent-sdk/quickstart.md",
+    "title": "Claude Agent SDK - Quickstart",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://docs.github.com/en/copilot/building-copilot-extensions/about-building-copilot-extensions",
+    "title": "About Building Copilot Extensions (GitHub Docs)",
+    "fetched_at": "2026-05-10T14:16:00+09:00"
+  }
+]

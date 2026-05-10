@@ -1,0 +1,32 @@
+[
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/?utm_source=openai",
+    "title": "The next evolution of the Agents SDK",
+    "fetched_at": "2026-05-09 23:19:52"
+  },
+  {
+    "sdk": "OpenAI Agents SDK",
+    "url": "https://openai.github.io/openai-agents-js/guides/agents/?utm_source=openai",
+    "title": "Agents fundamentals",
+    "fetched_at": "2026-05-09 23:19:52"
+  },
+  {
+    "sdk": "Claude Agent SDK",
+    "url": "https://docs.claude.com/de/api/agent-sdk/overview?utm_source=openai",
+    "title": "Agent SDK Übersicht",
+    "fetched_at": "2026-05-09 23:19:52"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/sdk-getting-started?utm_source=openai",
+    "title": "Getting started with Copilot SDK",
+    "fetched_at": "2026-05-09 23:19:52"
+  },
+  {
+    "sdk": "GitHub Copilot SDK",
+    "url": "https://github.com/github/copilot-sdk?utm_source=openai",
+    "title": "GitHub Copilot SDK README",
+    "fetched_at": "2026-05-09 23:19:52"
+  }
+]
